@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+frontend/.expo/
+
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+
+# Environment
+.env
+*.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+scripts.sql
