@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Invoice Management",
+    "slug": "invoice-management",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "invoiceapp",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
